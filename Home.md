@@ -98,6 +98,7 @@ cmsearch_tblout_deoverlap's `develop` branch:
      # check-cmsearch-v-cmscan.pl  and cmsearch-deoverlap.pl
    $ git commit -a -m "Version number bumped to 0.1"
      # do and commit any other work needed to test/stabilize the release.
+     # *including* running 'sh ./test.sh'
 ```
 When you're finished merge the cmsearch_tblout_deoverlap release branch as follows:
 
@@ -133,7 +134,7 @@ release branch.
    $ git commit -a -m "Version number bumped to 0.04"
 ```
 
-Now you fix the bug(s), in one or more commits. When you're done, the
+Now you fix the bug(s), in one or more commits. Then run `sh ./test.sh`. When you're done, the
 finishing procedure is just like a release:
 
 ```bash 
