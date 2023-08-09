@@ -105,8 +105,8 @@ When you're finished merge the cmsearch_tblout_deoverlap release branch as follo
 ```bash 
    $ git checkout master
    $ git merge --no-ff -m "Merges release-0.1 branch into master" release-0.1
-   $ git tag -a -m "Tags 0.1 release" 0.1
-   $ git push origin 0.1
+   $ git tag -a -m "Tags cmsearch_tlbout_deoverlap-0.1 release" cmsearch_tblout_deoverlap-0.1
+   $ git push origin cmsearch_tblout_deoverlap-0.1
       # Now merge release branch back to develop...
    $ git checkout develop
    $ git merge --no-ff -m "Merges release-0.1 branch into develop" release-0.1
@@ -141,8 +141,8 @@ finishing procedure is just like a release:
     $ git checkout master              
     $ git merge --no-ff hotfix-0.04
     $ git push
-    $ git tag -a -m "Tags 0.04 release" 0.04
-    $ git push origin 0.04
+    $ git tag -a -m "Tags cmsearch_tblout_deoverlap-0.04 release" cmsearch_tblout_deoverlap-0.04
+    $ git push origin cmsearch_tblout_deoverlap-0.04
     $ git checkout develop              
     $ git merge --no-ff hotfix-0.04
     $ git push
